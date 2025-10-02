@@ -1,0 +1,23 @@
+/* css/style.css - minimal, responsive */
+:root { --accent: #0b5ed7; --muted:#666; font-family: Inter, system-ui, Arial, sans-serif; }
+*{box-sizing:border-box}
+body{margin:0;color:#111;line-height:1.4}
+.site-header{background:#f7f9fc;padding:20px;border-bottom:1px solid #eee}
+.site-header h1{margin:0;font-size:24px}
+.container{max-width:980px;margin:24px auto;padding:0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{border:1px solid #e6e6e6;padding:14px;border-radius:8px;background:white}
+.card h3{margin:0 0 6px 0}
+.meta{color:var(--muted);font-size:14px;margin:6px 0}
+.price{margin:8px 0;font-weight:600}
+.card-actions{display:flex;gap:8px;margin-top:10px}
+.btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:white;text-decoration:none}
+.btn.outline{background:transparent;border:1px solid var(--accent);color:var(--accent)}
+.site-footer{padding:20px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid #f0f0f0;margin-top:24px}
+label{display:block;margin-top:8px}
+input,select,textarea{width:100%;padding:8px;border:1px solid #ddd;border-radius:6px;margin-top:6px}
+.back-link{float:right;text-decoration:none;color:var(--muted);font-size:14px}
+@media (max-width:600px){
+  .site-header{padding:14px}
+  .back-link{float:none;display:block;margin-top:8px}
+}
